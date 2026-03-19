@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Patna Darbar Restaurant</title>
+</head>
+
+<body style="text-align:center; font-family:Arial;">
+
+<h1>🍽️ Patna Darbar Restaurant</h1>
+<h3>Scan → Order → Enjoy 😋</h3>
+
+<hr>
+
+<h2>🍕 Pizza - ₹200</h2>
+<a href="https://wa.me/918986353090?text=Table 1 se 1 Pizza order">
+<button style="padding:10px;">Order Pizza</button>
+</a>
+
+<br><br>
+
+<h2>🍔 Burger - ₹100</h2>
+<a href="https://wa.me/918986353090?text=Table 1 se 1 Burger order">
+<button style="padding:10px;">Order Burger</button>
+</a>
+
+<br><br>
+
+<h2>🥤 Cold Drink - ₹50</h2>
+<a href="https://wa.me/918986353090?text=Table 1 se 1 Cold Drink order">
+<button style="padding:10px;">Order Cold Drink</button>
+</a>
+
+<br><br><br>
+
+<a href="https://wa.me/918986353090?text=Table 1 par waiter bhejiye">
+<button style="padding:10px; background:green; color:white;">
+Call Waiter
+</button>
+</a>
+
+<br><br>
+
+<p>Thank you ❤️ Visit Again</p>
+
+</body>
+</html>
